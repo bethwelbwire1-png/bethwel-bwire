@@ -1,0 +1,135 @@
+
+/* =========================================================
+   BETHWEL BWIRE — ANIMATIONS
+   File: css/animations.css
+   ========================================================= */
+
+/* 1. SMOOTH PAGE NAVIGATION */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+/* 2. GLOBAL TRANSITIONS */
+a,
+button,
+.button,
+.content-card,
+.primary-nav__link,
+.tag,
+.social-link {
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+/* 3. CARD HOVER EFFECT */
+.content-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+}
+
+/* 4. NAVIGATION HOVER EFFECT */
+.primary-nav__link:hover {
+    transform: translateX(3px);
+}
+
+/* 5. BUTTON HOVER EFFECT */
+.button:hover {
+    transform: translateY(-2px);
+}
+
+/* 6. PROFILE IMAGE HOVER EFFECT */
+.brand__portrait,
+.hero__portrait img {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.brand__portrait:hover,
+.hero__portrait img:hover {
+    transform: scale(1.025);
+    box-shadow: 0 12px 30px rgb(0 0 0 / 20%);
+}
+
+/* 7. TAG HOVER EFFECT */
+.tag:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+/* 8. SECTION ENTRANCE ANIMATION */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero,
+.section {
+    animation: fadeInUp 0.65s ease both;
+}
+
+.section:nth-of-type(2) {
+    animation-delay: 0.08s;
+}
+
+.section:nth-of-type(3) {
+    animation-delay: 0.14s;
+}
+
+/* 9. TIMELINE HOVER EFFECT */
+.timeline-item {
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.timeline-item:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+}
+
+/* 10. ACCESSIBILITY: REDUCE MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Scroll-triggered reveal animation */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+}
+
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

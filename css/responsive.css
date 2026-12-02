@@ -1,0 +1,353 @@
+
+/* =========================================================
+   BETHWEL BWIRE — RESPONSIVE STYLESHEET
+   File: css/responsive.css
+   ========================================================= */
+
+/* 1. LARGE LAPTOPS */
+@media (max-width: 1200px) {
+    :root {
+        --sidebar-width: 255px;
+    }
+
+    .sidebar {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .main-content {
+        padding-right: 35px;
+        padding-left: 35px;
+    }
+
+    .hero {
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .card-grid--three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 2. TABLETS AND SMALL LAPTOPS */
+@media (max-width: 900px) {
+    :root {
+        --sidebar-width: 220px;
+    }
+
+    .sidebar {
+        padding: 28px 16px 20px;
+    }
+
+    .brand__portrait {
+        width: 95px;
+        height: 95px;
+    }
+
+    .sidebar__name {
+        font-size: 1.15rem;
+    }
+
+    .main-content {
+        padding: 30px 24px 20px;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) 210px;
+        min-height: 360px;
+        padding: 25px;
+    }
+
+    .hero__portrait {
+        max-width: 210px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 4vw, 2.7rem);
+    }
+
+    .card-grid--three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 3. TABLETS AND LARGE PHONES */
+@media (max-width: 700px) {
+    .sidebar {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        max-height: none;
+        padding: 20px 18px 15px;
+        overflow: visible;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .sidebar__identity {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding-bottom: 15px;
+        text-align: left;
+    }
+
+    .brand {
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .brand__portrait {
+        width: 65px;
+        height: 65px;
+        margin: 0;
+    }
+
+    .sidebar__name {
+        font-size: 1.15rem;
+    }
+
+    .sidebar__role {
+        margin-top: 3px;
+        font-size: 0.78rem;
+    }
+
+    .primary-nav {
+        margin-top: 8px;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .primary-nav__list {
+        width: max-content;
+        flex-direction: row;
+        gap: 5px;
+        padding-bottom: 7px;
+    }
+
+    .primary-nav__link {
+        min-height: 37px;
+        padding: 7px 11px;
+        white-space: nowrap;
+        font-size: 0.79rem;
+    }
+
+    .sidebar__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .sidebar__actions .button {
+        min-height: 38px;
+        padding: 8px 12px;
+        font-size: 0.78rem;
+    }
+
+    .sidebar__social {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+        max-width: none;
+        margin-left: 0;
+        padding: 22px 18px 20px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .hero__portrait {
+        width: min(75%, 230px);
+        grid-row: 1;
+    }
+
+    .hero__portrait img {
+        aspect-ratio: 1;
+        border-radius: 50%;
+    }
+
+    .hero__text {
+        grid-row: 2;
+    }
+
+    .hero__contact {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .section {
+        margin-top: 25px;
+    }
+
+    .card-grid--three,
+    .card-grid--two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .timeline-item {
+        padding: 20px;
+    }
+}
+
+/* 4. MOBILE PHONES */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .sidebar {
+        padding: 15px 13px 10px;
+    }
+
+    .sidebar__identity {
+        gap: 11px;
+    }
+
+    .brand__portrait {
+        width: 55px;
+        height: 55px;
+    }
+
+    .sidebar__name {
+        font-size: 1.02rem;
+    }
+
+    .sidebar__role {
+        font-size: 0.72rem;
+    }
+
+    .primary-nav__link {
+        padding: 6px 9px;
+        font-size: 0.74rem;
+    }
+
+    .sidebar__actions {
+        gap: 6px;
+    }
+
+    .sidebar__actions .button {
+        flex: 1 1 auto;
+        min-height: 36px;
+        padding: 7px 9px;
+        font-size: 0.74rem;
+    }
+
+    .main-content {
+        padding: 16px 12px 18px;
+    }
+
+    .hero {
+        gap: 19px;
+        padding: 20px 17px;
+        border-radius: 13px;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.9rem, 9vw, 2.5rem);
+    }
+
+    .hero__headline {
+        font-size: 0.9rem;
+    }
+
+    .hero__intro {
+        font-size: 0.88rem;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+    }
+
+    .hero__actions .button {
+        width: 100%;
+    }
+
+    .hero__portrait {
+        width: min(68%, 190px);
+    }
+
+    .section {
+        margin-top: 21px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.4rem;
+    }
+
+    .content-card {
+        padding: 17px;
+        border-radius: 11px;
+    }
+
+    .card-grid--three,
+    .card-grid--two {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .timeline {
+        gap: 12px;
+    }
+
+    .timeline-item {
+        padding: 17px 15px;
+    }
+
+    .timeline-item__heading {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .timeline-item h3 {
+        font-size: 1.02rem;
+    }
+
+    .status-label {
+        align-self: flex-start;
+    }
+
+    .contact-card {
+        padding: 18px;
+    }
+
+    .contact-card__label {
+        min-width: 0;
+        display: block;
+        margin-bottom: 2px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 28px;
+        font-size: 0.76rem;
+    }
+}
+
+/* 5. VERY SMALL SCREENS */
+@media (max-width: 350px) {
+    .sidebar__actions {
+        flex-direction: column;
+    }
+
+    .sidebar__actions .button {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .main-content {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+}
